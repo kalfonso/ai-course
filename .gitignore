@@ -1,1 +1,3 @@
-agent-labs/.venv
+.idea
+.venv/*
+__pycache__/

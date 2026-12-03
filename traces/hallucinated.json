@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "kind": "model",
+  "name": "llm",
+  "args": "",
+  "outcome": "ok",
+  "error": null,
+  "ms": 900,
+  "tokens": 400
+ },
+ {
+  "i": 1,
+  "kind": "tool",
+  "name": "lookup_customer",
+  "args": "{\"email\":\"mia@example.com\"}",
+  "outcome": "error",
+  "error": "Unknown tool 'lookup_customer'. Available: find_orders, get_order, refund_order",
+  "ms": 5,
+  "tokens": 0
+ },
+ {
+  "i": 2,
+  "kind": "model",
+  "name": "llm",
+  "args": "",
+  "outcome": "ok",
+  "error": null,
+  "ms": 900,
+  "tokens": 400
+ }
+]

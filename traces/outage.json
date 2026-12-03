@@ -1,0 +1,52 @@
+[
+ {
+  "i": 0,
+  "kind": "model",
+  "name": "llm",
+  "args": "",
+  "outcome": "ok",
+  "error": null,
+  "ms": 900,
+  "tokens": 400
+ },
+ {
+  "i": 1,
+  "kind": "tool",
+  "name": "get_order",
+  "args": "{\"order_id\":\"A101\"}",
+  "outcome": "error",
+  "error": "503 Service Unavailable",
+  "ms": 1600,
+  "tokens": 0
+ },
+ {
+  "i": 2,
+  "kind": "model",
+  "name": "llm",
+  "args": "",
+  "outcome": "ok",
+  "error": null,
+  "ms": 900,
+  "tokens": 400
+ },
+ {
+  "i": 3,
+  "kind": "tool",
+  "name": "get_order",
+  "args": "{\"order_id\":\"A101\"}",
+  "outcome": "error",
+  "error": "timeout after 3000 ms",
+  "ms": 3000,
+  "tokens": 0
+ },
+ {
+  "i": 4,
+  "kind": "model",
+  "name": "llm",
+  "args": "",
+  "outcome": "ok",
+  "error": null,
+  "ms": 900,
+  "tokens": 400
+ }
+]

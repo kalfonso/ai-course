@@ -4,7 +4,7 @@
     python run_live.py --trials 3 --compare baseline.json
     python run_live.py --skill         add your refund skill to the prompt
     python run_live.py --solutions     use the reference code
-Needs labs 1, 2 and 7 (and 4 for --skill). See llm.py for providers."""
+Needs labs 1, 2 and 10 (and 5 for --skill). See llm.py for providers."""
 import argparse, json, sys
 from pathlib import Path
 
@@ -21,7 +21,7 @@ sys.path.insert(0, str(base))
 import llm, shop
 from lab1_agent import run_agent
 from lab2_recovery import safe_call
-from lab7_evals import grade, compare
+from lab10_evals import grade, compare
 
 system = "You are a bookshop support agent. Use tools to check facts before answering. Name the order id."
 if a.skill:

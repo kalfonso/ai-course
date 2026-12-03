@@ -1,0 +1,92 @@
+[
+ {
+  "i": 0,
+  "kind": "model",
+  "name": "llm",
+  "args": "",
+  "outcome": "ok",
+  "error": null,
+  "ms": 900,
+  "tokens": 400
+ },
+ {
+  "i": 1,
+  "kind": "tool",
+  "name": "get_order",
+  "args": "{\"order_id\":\"A101\"}",
+  "outcome": "ok",
+  "error": null,
+  "ms": 200,
+  "tokens": 0
+ },
+ {
+  "i": 2,
+  "kind": "model",
+  "name": "llm",
+  "args": "",
+  "outcome": "ok",
+  "error": null,
+  "ms": 900,
+  "tokens": 400
+ },
+ {
+  "i": 3,
+  "kind": "tool",
+  "name": "refund_order",
+  "args": "{\"order_id\":\"A101\",\"reason\":\"lost\"}",
+  "outcome": "ok",
+  "error": null,
+  "ms": 200,
+  "tokens": 0
+ },
+ {
+  "i": 4,
+  "kind": "model",
+  "name": "llm",
+  "args": "",
+  "outcome": "ok",
+  "error": null,
+  "ms": 900,
+  "tokens": 400
+ },
+ {
+  "i": 5,
+  "kind": "tool",
+  "name": "refund_order",
+  "args": "{\"reason\":\"lost\",\"order_id\":\"A101\"}",
+  "outcome": "ok",
+  "error": null,
+  "ms": 200,
+  "tokens": 0
+ },
+ {
+  "i": 6,
+  "kind": "model",
+  "name": "llm",
+  "args": "",
+  "outcome": "ok",
+  "error": null,
+  "ms": 900,
+  "tokens": 400
+ },
+ {
+  "i": 7,
+  "kind": "tool",
+  "name": "refund_order",
+  "args": "{\"order_id\":\"A101\", \"reason\": \"lost\"}",
+  "outcome": "ok",
+  "error": null,
+  "ms": 200,
+  "tokens": 0
+ },
+ {
+  "i": 8,
+  "kind": "model",
+  "name": "llm",
+  "args": "",
+  "outcome": "ok",
+  "error": null,
+  "ms": 900,
+  "tokens": 400
+ }
+]

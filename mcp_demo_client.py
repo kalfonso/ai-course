@@ -5,7 +5,7 @@ from mcp import StdioServerParameters, stdio_client
 from mcp.client.client import Client
 
 root = Path(__file__).parent
-server = root / ("solutions" if "--solutions" in sys.argv else ".") / "lab5_mcp_server.py"
+server = root / ("solutions" if "--solutions" in sys.argv else ".") / "lab6_mcp_server.py"
 
 async def main():
     params = StdioServerParameters(command=sys.executable, args=[str(server)], env={"PYTHONPATH": str(root)})

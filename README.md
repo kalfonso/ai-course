@@ -1,8 +1,8 @@
 # AI Course
 
-AI course to understand basic agentic AI programming concepts.
+This is an AI course for myself to understand basic agentic AI programming concepts.
 
-# Zero-cost AI agent engineering labs
+# Setup: Zero-cost AI agent engineering labs
 
 Open course.html in a browser for the lessons: 13 labs and one grading excercise at the end.
 
